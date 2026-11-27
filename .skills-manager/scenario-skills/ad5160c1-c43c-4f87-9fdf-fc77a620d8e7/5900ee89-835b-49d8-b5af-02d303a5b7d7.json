@@ -6,6 +6,7 @@
   "tools": {
     "codex": true,
     "cursor": true,
+    "github_copilot": true,
     "opencode": true,
     "warp": true
   }
